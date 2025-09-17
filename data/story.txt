@@ -1,0 +1,4 @@
+The quick brown fox jumps over the lazy dog. This is the first sentence.
+This is the second sentence, and it is a little bit longer.
+The third sentence is here to add more content for our example.
+Finally, the fourth and last sentence concludes our short story.
